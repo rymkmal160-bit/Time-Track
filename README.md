@@ -33,9 +33,9 @@ To track completed and pending tasks.
 
 
 ## Team Members
-**Reema Alahmadi**
-**Retal Alahmadi**
-**Doha Alenezi**
-**Rifal Alamri**
-**Reem Alsultan**
-**Ruba zulibany**
+- Reema Alahmadi
+- Retal Alahmadi
+- Doha Alenezi
+- Rifal Alamri
+- Reem Alsultan
+- Ruba zulibany
