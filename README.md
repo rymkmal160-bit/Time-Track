@@ -9,7 +9,7 @@ Many people do not know where their time goes.
 They may spend a lot of time on studying, social media, sleeping, or entertainment without tracking it.
 
 ## objectives 
-- The main objectives of Time-Track are:
+The main objectives of Time-Track are:
 - To organize tasks and appointments.
 - To set priorities for different tasks.
 - To remind users of upcoming tasks and appointments.
