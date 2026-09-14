@@ -31,6 +31,9 @@ To track completed and pending tasks.
 - Daily summary 
 - weekly summary
 
+## project tools 
+- GetHub
+- Trello
 
 ## Team Members
 - Reema Alahmadi
