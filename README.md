@@ -34,6 +34,8 @@ The main objectives of Time-Track are:
 ## project tools 
 - GetHub
 - Trello
+- draw.io
+- canva
 
 ## Team Members
 - Reema Alahmadi
