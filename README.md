@@ -32,7 +32,7 @@ The main objectives of Time-Track are:
 - weekly summary
 
 ## Project tools 
-- GetHub
+- GitHub
 - Trello
 - draw.io
 - canva
