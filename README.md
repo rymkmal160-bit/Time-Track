@@ -1,4 +1,4 @@
-# Time Track Project
+# Time Track 
 ## Project Description 
 Time Track is a project that helps users track the time they spend on studying, sleeping, exercising, and using their phones.
 
